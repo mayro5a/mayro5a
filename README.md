@@ -3,13 +3,6 @@
 
 ###
 
-<div data-importer="stats" align="center">
-  <img src="./profile/stats.svg" height="150" alt="stats graph" />
-  <img src="./profile/top-langs.svg" height="150" alt="languages graph" />
-</div>
-
-###
-
 <img data-importer="image" align="right" height="171" src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExd2VrNmZlNjR4anlhcmJ6cDM4MmZocndoOGZ2bTVuMnhqNjg4dzE4eCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/hb7Rf3Vhp409wqJ8Kt/200.webp" />
 
 ### Sobre mim
@@ -44,10 +37,6 @@ Fora do código, sou apaixonado por jogos, música, tecnologia e astronomia. Sem
 ###
 
 <br clear="both">
-
-###
-
-<img data-importer="snake" src="./profile/snake.svg" alt="Snake animation" />
 
 ###
 
